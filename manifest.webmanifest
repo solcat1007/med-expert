@@ -1,0 +1,12 @@
+{
+  "name": "常见症状问诊专家系统",
+  "short_name": "症状问诊专家",
+  "description": "基于 MYCIN 置信度的症状鉴别推理 · 20+ 产生式规则",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071a1c",
+  "theme_color": "#3ddc97",
+  "lang": "zh-CN",
+  "icons": []
+}
